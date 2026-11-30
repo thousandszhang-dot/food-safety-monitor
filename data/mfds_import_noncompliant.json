@@ -1,9 +1,9 @@
 {
   "source": "MFDS Imported Food Non-compliance",
   "sourceUrl": "https://impfood.mfds.go.kr/CFCEE01F01",
-  "collectedAt": "2026-11-30T04:49:41Z",
-  "publishedTotalAtCollection": 551,
-  "recordsCollected": 551,
+  "collectedAt": "2026-11-30T16:36:09Z",
+  "publishedTotalAtCollection": 550,
+  "recordsCollected": 550,
   "records": [
     {
       "id": "202600819722",
@@ -11406,27 +11406,6 @@
       "manufactureExpiryText": "",
       "sourceUrl": "https://impfood.mfds.go.kr/CFCEE01F01",
       "recordUrl": "https://impfood.mfds.go.kr/CFCEE01F01#notice-202600338821",
-      "fieldExtraction": "detectedValueText/complianceStandardText are best-effort parses; nonComplianceText is authoritative source text"
-    },
-    {
-      "id": "202600353374",
-      "sourceCountry": "KR",
-      "sourceCountryName": "韩国",
-      "noticeDate": "2026-06-01",
-      "importingCountry": "韩国",
-      "originCountry": "일본",
-      "originCountrySourceLabel": "制造国家（MFDS 原字段）",
-      "productName": "여유가득 미노 도자기 접시",
-      "productNameEnglish": "SMALL PLATE KOIMARI",
-      "productCategory": "기구또는용기.포장",
-      "productType": "도자기제",
-      "nonComplianceText": "납 규격 초과(규격: 0.5mg/L 이하(액체를 채웠을때 깊이가 2.5cm 이상, 가열조리용); 결과 : 검체1)0.80mg/L, 검체2)1.14mg/L, 검체4)0.76mg/L, 검체 5)1.95mg/L)",
-      "detectedValueText": null,
-      "complianceStandardText": null,
-      "handlingAgency": "부산청(신선대)",
-      "manufactureExpiryText": "",
-      "sourceUrl": "https://impfood.mfds.go.kr/CFCEE01F01",
-      "recordUrl": "https://impfood.mfds.go.kr/CFCEE01F01#notice-202600353374",
       "fieldExtraction": "detectedValueText/complianceStandardText are best-effort parses; nonComplianceText is authoritative source text"
     },
     {
