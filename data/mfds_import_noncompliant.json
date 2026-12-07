@@ -1,9 +1,9 @@
 {
   "source": "MFDS Imported Food Non-compliance",
   "sourceUrl": "https://impfood.mfds.go.kr/CFCEE01F01",
-  "collectedAt": "2026-12-07T04:55:00Z",
-  "publishedTotalAtCollection": 539,
-  "recordsCollected": 539,
+  "collectedAt": "2026-12-07T16:41:13Z",
+  "publishedTotalAtCollection": 540,
+  "recordsCollected": 540,
   "records": [
     {
       "id": "202600833084",
@@ -24,6 +24,27 @@
       "manufactureExpiryText": "",
       "sourceUrl": "https://impfood.mfds.go.kr/CFCEE01F01",
       "recordUrl": "https://impfood.mfds.go.kr/CFCEE01F01#notice-202600833084",
+      "fieldExtraction": "detectedValueText/complianceStandardText are best-effort parses; nonComplianceText is authoritative source text"
+    },
+    {
+      "id": "202600856622",
+      "sourceCountry": "KR",
+      "sourceCountryName": "韩国",
+      "noticeDate": "2026-12-07",
+      "importingCountry": "韩国",
+      "originCountry": "태국",
+      "originCountrySourceLabel": "制造国家（MFDS 原字段）",
+      "productName": "판다뉴스",
+      "productNameEnglish": "FRESH PANDANUS",
+      "productCategory": "농.임산물",
+      "productType": "판다누스(잎,신선)",
+      "nonComplianceText": "펜피록시메이트 0.06 mg/kg, 피리다벤 0.02  mg/kg 검출 [기준규격: 0.01 mg/kg 이하]",
+      "detectedValueText": "0.06 mg/kg",
+      "complianceStandardText": "0.01 mg/kg 이하",
+      "handlingAgency": "경인청(공항)",
+      "manufactureExpiryText": "",
+      "sourceUrl": "https://impfood.mfds.go.kr/CFCEE01F01",
+      "recordUrl": "https://impfood.mfds.go.kr/CFCEE01F01#notice-202600856622",
       "fieldExtraction": "detectedValueText/complianceStandardText are best-effort parses; nonComplianceText is authoritative source text"
     },
     {
